@@ -435,3 +435,5 @@ This project was developed as a personal portfolio to demonstrate practical skil
 - Data Science
 - Dashboard Development
 - Smart Agriculture
+
+- 🔗  https://smart-hydroponic-ml.streamlit.app/
